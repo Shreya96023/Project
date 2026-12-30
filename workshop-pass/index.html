@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Workshop Pass Maker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="layout">
+    <form class="controls" id="passForm">
+      <h1>Workshop Pass Maker</h1>
+
+      <label for="studentName">Name</label>
+      <input id="studentName" type="text" placeholder="Type your name" />
+
+      <label for="workshopSelect">Workshop</label>
+      <select id="workshopSelect">
+        <option value="Intro to CSS">Intro to CSS</option>
+        <option value="Responsive Layouts">Responsive Layouts</option>
+        <option value="DOM Basics">DOM Basics</option>
+      </select>
+
+      <div class="actions">
+        <button type="button" id="themeToggle">Switch Theme</button>
+        <button type="button" id="resetBtn">Reset</button>
+      </div>
+    </form>
+
+    <section class="pass" id="passCard" data-theme="light" aria-live="polite">
+      <p class="label">WORKSHOP PASS</p>
+      <h2 id="passName">Your name</h2>
+      <p id="passWorkshop">Intro to CSS</p>
+      <p class="brand">HackSlash · NIT PATNA</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
